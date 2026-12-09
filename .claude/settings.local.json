@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake -S . -B build)",
+      "Bash(cmake --build build)",
+      "Bash(C:/msys64/mingw64/bin/g++.exe -std=gnu++23 -O0 -c code/main.cpp -o /tmp/main_test.obj)",
+      "Bash(C:/msys64/mingw64/bin/g++.exe --version)",
+      "Bash(C:/msys64/mingw64/bin/g++.exe -std=gnu++23 -E -x c++ /tmp/t.cpp -o /tmp/t3.i)",
+      "Bash(echo \"plain EXIT=$?\")",
+      "Bash(C:/msys64/mingw64/bin/g++.exe -std=gnu++23 -E -x c++ /tmp/t.cpp -fmodules-ts -o /tmp/t4.i)",
+      "Bash(echo \"modules EXIT=$?\")",
+      "Bash(echo \"BUILD EXIT=$?\")",
+      "Bash(C:/msys64/mingw64/bin/g++.exe -O3 -DNDEBUG -std=gnu++23 -E -x c++ C:/adi/src/cpp_playground/code/main.cpp -fmodules-ts -fdeps-format=p1689r5 -fdeps-file=/c/adi/src/cpp_playground/build/m.ddi -fdeps-target=/c/adi/src/cpp_playground/build/m.obj -o /c/adi/src/cpp_playground/build/m.i)",
+      "Bash(echo \"main scan EXIT=$?\")",
+      "Bash(C:/msys64/mingw64/bin/g++.exe -O3 -DNDEBUG -std=gnu++23 -E -x c++ C:/adi/src/cpp_playground/code/tokenizer.cpp -fmodules-ts -fdeps-format=p1689r5 -fdeps-file=/c/adi/src/cpp_playground/build/tok.ddi -fdeps-target=/c/adi/src/cpp_playground/build/tok.obj -o /c/adi/src/cpp_playground/build/tok.i)",
+      "Bash(echo \"tokenizer scan EXIT=$?\")"
+    ]
+  }
+}

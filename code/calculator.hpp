@@ -36,12 +36,14 @@ namespace calculator {
 
     template<Numeric T>
     [[nodiscard]] constexpr T modulus(T a, T b) {
+        // Guarded for both integral and floating point types: fmod(a, 0.0)
+        // returns NaN instead of throwing, so the check must not be skipped.
+        if (b == T{0}) {
+            throw std::invalid_argument("Modulus by zero is not allowed");
+        }
         if constexpr (std::floating_point<T>) {
             return static_cast<T>(std::fmod(static_cast<double>(a), static_cast<double>(b)));
         } else {
-            if (b == T{0}) {
-                throw std::invalid_argument("Modulus by zero is not allowed");
-            }
             return a % b;
         }
     }

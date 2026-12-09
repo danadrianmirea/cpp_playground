@@ -1,0 +1,7 @@
+[1/18] Scanning C:/adi/src/cpp_playground/code/main.cpp for CXX dependencies
+FAILED: [code=1] code/CMakeFiles/cpp_playground.dir/main.cpp.obj.ddi 
+C:\msys64\mingw64\bin\g++.exe   -O3 -DNDEBUG -std=gnu++23 -E -x c++ C:/adi/src/cpp_playground/code/main.cpp -MT code\CMakeFiles\cpp_playground.dir\main.cpp.obj.ddi -MD -MF code\CMakeFiles\cpp_playground.dir\main.cpp.obj.ddi.d -fmodules-ts -fdeps-file=code\CMakeFiles\cpp_playground.dir\main.cpp.obj.ddi -fdeps-target=code\CMakeFiles\cpp_playground.dir\main.cpp.obj -fdeps-format=p1689r5 -o code\CMakeFiles\cpp_playground.dir\main.cpp.obj.ddi.i
+[2/18] Scanning C:/adi/src/cpp_playground/code/test/expressionEvaluatorTest.cpp for CXX dependencies
+FAILED: [code=1] code/test/CMakeFiles/cpp_playground_tests.dir/expressionEvaluatorTest.cpp.obj.ddi 
+C:\msys64\mingw64\bin\g++.exe  -IC:/adi/src/cpp_playground/code -isystem C:/msys64/mingw64/include/CppUTest -isystem C:/msys64/mingw64/include/CppUTestExt -O3 -DNDEBUG -std=gnu++23 -E -x c++ C:/adi/src/cpp_playground/code/test/expressionEvaluatorTest.cpp -MT code\test\CMakeFiles\cpp_playground_tests.dir\expressionEvaluatorTest.cpp.obj.ddi -MD -MF code\test\CMakeFiles\cpp_playground_tests.dir\expressionEvaluatorTest.cpp.obj.ddi.d -fmodules-ts -fdeps-file=code\test\CMakeFiles\cpp_playground_tests.dir\expressionEvaluatorTest.cpp.obj.ddi -fdeps-target=code\test\CMakeFiles\cpp_playground_tests.dir\expressionEvaluatorTest.cpp.obj -fdeps-format=p1689r5 -o code\test\CMakeFiles\cpp_playground_tests.dir\expressionEvaluatorTest.cpp.obj.ddi.i
+ninja: build stopped: subcommand failed.

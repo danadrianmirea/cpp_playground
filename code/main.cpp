@@ -1,7 +1,7 @@
-#include "bigNumberLib.hpp"
+#include "expressionEvaluator.hpp"
 
-int main() 
-{    
-    adi_big_number::demoBigNumber();
+int main()
+{
+    adi_expr::demoExpressionEvaluator();
     return 0;
 }
