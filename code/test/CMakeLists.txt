@@ -1,7 +1,8 @@
 # Find CppUTest package (installed via MSYS2 pacman)
 set(CMAKE_PREFIX_PATH "${CMAKE_PREFIX_PATH};C:/msys64/mingw64/lib/CppUTest/cmake")
 
-find_package(CppUTest REQUIRED)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(CPPUTEST REQUIRED IMPORTED_TARGET cpputest)
 
 # Collect all test source files
 file(GLOB TEST_SOURCES *.cpp)
